@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fawez Yahyaoui — Certified Offset Printing Technician</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" onclick="openModal('about')">
+      <span class="brand-mark">FY</span>
+      <div class="brand-info">
+        <span class="brand-name">Fawez Yahyaoui</span>
+        <div class="cmyk-dots">
+          <span class="c"></span>
+          <span class="m"></span>
+          <span class="y"></span>
+          <span class="k"></span>
+          <span class="cmyk-label">CMYK</span>
+        </div>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <button class="nav-link" onclick="openModal('work')">Work</button>
+      <button class="nav-link" onclick="openModal('about')">About</button>
+      <button class="nav-link" onclick="openModal('watchlist')">Watchlist</button>
+      <button class="nav-link" onclick="openModal('music')">Music</button>
+      <button class="nav-link" onclick="openModal('books')">Books</button>
+      <button class="nav-link" onclick="openModal('photography')">Photos</button>
+      <button class="btn-contact" onclick="openModal('contact')">Get in Touch →</button>
+    </nav>
+  </header>
+
+  <div class="hero-badge">
+    <div class="hero-badge-icon">✦</div>
+    <div>
+      <h1>Certified Offset Printing Technician • KBA &amp; Heidelberg</h1>
+      <p>Click any object in my workspace to explore my life &amp; work</p>
+    </div>
+  </div>
+
+  <div class="hover-card" id="hoverCard">
+    <div class="hover-card-kicker" id="hcKicker">SECTION</div>
+    <h3 id="hcTitle">Title</h3>
+    <p id="hcDesc">Description</p>
+    <div class="hover-tags" id="hcTags"></div>
+    <span class="hover-cta">Click object to open →</span>
+  </div>
+
+  <main class="stage-wrapper" id="stageWrapper">
+    <div class="scene-container">
+      <div class="scene-aspect">
+        <img src="workspace.png" alt="Fawez Yahyaoui Interactive Printshop Workspace" class="scene-image" />
+
+        <button class="hotspot hs-watchlist" data-key="watchlist" onclick="openModal('watchlist')" aria-label="Watchlist">
+          <span class="hotspot-pulse"></span>
+        </button>
+
+        <button class="hotspot hs-music" data-key="music" onclick="openModal('music')" aria-label="Music">
+          <span class="hotspot-pulse"></span>
+        </button>
+
+        <button class="hotspot hs-photography" data-key="photography" onclick="openModal('photography')" aria-label="Photography">
+          <span class="hotspot-pulse"></span>
+        </button>
+
+        <button class="hotspot hs-books" data-key="books" onclick="openModal('books')" aria-label="Books">
+          <span class="hotspot-pulse"></span>
+        </button>
+
+        <button class="hotspot hs-about" data-key="about" onclick="openModal('about')" aria-label="About and Lifestyle">
+          <span class="hotspot-pulse"></span>
+        </button>
+
+        <button class="hotspot hs-work" data-key="work" onclick="openModal('work')" aria-label="Career and Work">
+          <span class="hotspot-pulse"></span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <div class="bottom-bar">
+    <div class="status-pill">
+      <span class="live-dot"></span>
+      <span>Official Printing Office of the Tunisian Republic • Radès, TN</span>
+    </div>
+  </div>
+
+  <section class="mobile-dock">
+    <div class="dock-scroll">
+      <button class="dock-pill active" onclick="openModal('about')">👤 About &amp; Lifestyle</button>
+      <button class="dock-pill" onclick="openModal('work')">⚙️ Career &amp; Work</button>
+      <button class="dock-pill" onclick="openModal('watchlist')">▶️ Watchlist</button>
+      <button class="dock-pill" onclick="openModal('music')">🎧 Music</button>
+      <button class="dock-pill" onclick="openModal('books')">📚 Books</button>
+      <button class="dock-pill" onclick="openModal('photography')">📷 Photography</button>
+    </div>
+
+    <div class="mobile-summary">
+      <h2>FAWEZ YAHYAOUI</h2>
+      <p>Certified Offset Printing Technician at the Official Printing Office of the Tunisian Republic (KBA Rapida &amp; Heidelberg Speedmaster). Tap any pill above to explore my story, press work, and interests.</p>
+      <button class="mobile-open-btn" onclick="openModal('about')">Explore Full Profile &amp; Career →</button>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" id="modalKicker">SECTION</div>
+          <h2 class="modal-title" id="modalTitle">Section Title</h2>
+          <p class="modal-subtitle" id="modalSubtitle">Subtitle</p>
+        </div>
+        <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
